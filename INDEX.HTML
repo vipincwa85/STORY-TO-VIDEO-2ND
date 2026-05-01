@@ -69,7 +69,7 @@ function login(){
 async function generateVideo(){
   status.innerText="⏳ Creating video...";
 
-  let res=await fetch("https://YOUR-BACKEND.onrender.com/video",{
+  let res=await fetch("https://story-to-video-backend.up.railway.app/video"),{
     method:"POST",
     headers:{"Content-Type":"application/json"},
     body:JSON.stringify({text:story.value})
